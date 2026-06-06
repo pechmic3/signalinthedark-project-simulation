@@ -1,0 +1,18 @@
+{
+  "name": "signal-in-the-dark-sim",
+  "version": "1.0.0",
+  "description": "A prototype simulation of the 'Signal in the Dark' emergency mesh network: two solar-powered nodes that communicate over a simulated LoRa radio link, each with a messaging view and an LLM-driven watchdog view.",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "demo": "SEED_SCENARIO=1 node src/server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "ws": "^8.18.0"
+  }
+}
